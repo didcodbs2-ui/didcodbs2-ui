@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+I'm a student in a Yeungnam University.
+My major is a computer.
+My email : didcodbs2@gmail.com
 <!--
 **didcodbs2-ui/didcodbs2-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
